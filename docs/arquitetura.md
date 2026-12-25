@@ -1,6 +1,6 @@
 # Arquitetura do protótipo
 
-O Muse Coder for Mobile é uma IDE mobile-first com agente de IA.
+O CodePocket é uma IDE mobile-first com agente de IA.
 
 ## Módulos
 

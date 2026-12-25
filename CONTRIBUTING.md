@@ -1,6 +1,6 @@
 # Como contribuir
 
-Obrigado por querer ajudar o Muse Coder for Mobile a crescer!
+Obrigado por querer ajudar o CodePocket a crescer!
 
 ## Formas de contribuir
 

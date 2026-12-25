@@ -1,4 +1,4 @@
-# Muse Coder for Mobile
+# CodePocket
 
 > Programar com IA, direto do celular. Sem notebook, sem desculpa.
 
@@ -8,7 +8,7 @@ preview ao vivo, terminal na nuvem e publicação com um toque.
 ## Por quê?
 
 A maioria das pessoas cria conteúdo pelo celular, mas programar ainda exige um
-computador. O Muse Coder for Mobile inverte isso: você descreve o que quer,
+computador. O CodePocket inverte isso: você descreve o que quer,
 a IA escreve o código, você revisa, testa e publica — tudo na tela do aparelho.
 
 ## O que o protótipo mostra
@@ -42,3 +42,7 @@ bem-vindas quanto código.
 ## Licença
 
 MIT — use, modifique e compartilhe.
+
+---
+
+*CodePocket é um projeto independente de Diego Brito, criado com ajuda do Muse. Não é um produto da Meta.*
